@@ -7,7 +7,7 @@ Built for builders, researchers, and anyone who learns from YouTube but doesn't 
 ## How It Works
 
 1. **Ingest** — Point at a YouTube channel, the script fetches all video transcripts and saves them as structured markdown files
-2. **Search** — Use [QMD](https://github.com/tobilu/qmd) (Quick Markdown Search) to query across all transcripts with hybrid search
+2. **Search** — Use [QMD](https://github.com/tobi/qmd) (Quick Markdown Search) to query across all transcripts with hybrid search
 
 No server, no database, no account needed. Everything runs locally.
 
@@ -16,7 +16,7 @@ No server, no database, no account needed. Everything runs locally.
 ### Prerequisites
 
 - Python 3.10+
-- [QMD](https://github.com/tobilu/qmd) — `npm install -g @tobilu/qmd`
+- [QMD](https://github.com/tobi/qmd) — `npm install -g @tobilu/qmd`
 - A [YouTube Data API key](#youtube-data-api-key)
 - A [transcriptapi.com API key](#transcriptapicom-key)
 
@@ -122,7 +122,7 @@ Now Claude Code can ingest channels and search your knowledge base directly in c
 
 ### With QMD Skill
 
-Install the [QMD skill](https://github.com/tobilu/qmd) for even richer search capabilities. Claude can then search your knowledge base directly:
+Install the [QMD skill](https://github.com/tobi/qmd) for even richer search capabilities. Claude can then search your knowledge base directly:
 
 ```
 > "Search my Starter Story knowledge base for businesses that started with under $500"
