@@ -33,7 +33,7 @@ cp .env.example .env
 ### Ingest a Channel
 
 ```bash
-python3 ingest.py "https://www.youtube.com/@gregisenberg" --since 2024-01-01
+python3 ingest.py "https://www.youtube.com/@StarterStoryHQ" --since 2024-01-01
 ```
 
 This will:
@@ -52,7 +52,7 @@ Re-running is safe — it skips already-downloaded transcripts.
 qmd query "solo SaaS business ideas under $1000 to start"
 
 # Search a specific channel
-qmd query -c gregisenberg "marketplace business model"
+qmd query -c starterstoryhq "how to start a business with no money"
 ```
 
 QMD uses hybrid search: BM25 keyword matching + vector similarity + LLM re-ranking. Search by exact terms or by meaning.
@@ -77,11 +77,11 @@ QMD uses hybrid search: BM25 keyword matching + vector similarity + LLM re-ranki
 
 ```
 data/
-└── gregisenberg/
+└── starterstoryhq/
     ├── videos.csv              # Video metadata (title, URL, date)
     └── transcripts/
-        ├── How_to_Build_a_SaaS.md
-        ├── Marketplace_Ideas_2024.md
+        ├── How_I_Built_a_1M_Business.md
+        ├── Side_Hustle_That_Makes_10K_Month.md
         └── ...
 ```
 
@@ -89,8 +89,8 @@ Each transcript file has YAML frontmatter:
 
 ```yaml
 ---
-title: "How to Build a SaaS in 2024"
-channel: greg-isenberg
+title: "How I Built a $1M Business"
+channel: starter-story
 url: https://www.youtube.com/watch?v=abc123
 published: 2024-03-15
 ---
