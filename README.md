@@ -108,7 +108,7 @@ This is where it gets powerful. Once you've ingested a few channels, the transcr
 
 ```
 > "Search my Starter Story knowledge base for businesses that started with under $500"
-> "What pricing strategies does Hormozi recommend? Cross-reference with Starter Story case studies."
+> "What pricing strategies do Starter Story founders use? Find examples of freemium vs paid-from-day-one."
 > "Find all mentions of newsletter businesses across my indexed channels"
 ```
 
@@ -121,7 +121,7 @@ This is where it gets powerful. Once you've ingested a few channels, the transcr
 - **Idea mining:** "What business ideas have been mentioned that cost under $500 to start?"
 - **Research:** "What does this creator think about AI wrappers?"
 - **Learning:** "Summarise all advice about pricing strategy across channels"
-- **Competitive analysis:** "Compare what Hormozi and Isenberg say about service businesses"
+- **Competitive analysis:** "Compare bootstrapped vs funded founders across all indexed channels"
 
 ## Limitations
 
