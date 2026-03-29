@@ -98,6 +98,22 @@ published: 2024-03-15
 [full transcript text]
 ```
 
+## Use with Claude Code / Codex
+
+This is where it gets powerful. Once you've ingested a few channels, the transcripts become local context that AI coding agents can reason over.
+
+**With Claude Code**, install the [QMD skill](https://github.com/tobilu/qmd) and Claude can search your knowledge base directly during conversations:
+
+```
+> "Search my Starter Story knowledge base for businesses that started with under $500"
+> "What pricing strategies does Hormozi recommend? Cross-reference with Starter Story case studies."
+> "Find all mentions of newsletter businesses across my indexed channels"
+```
+
+**With Codex or any agent that reads local files**, the `data/` folder is just markdown — any tool that can read files can use it as context. Point your agent at `data/<channel>/transcripts/` and it has the full knowledge of that channel.
+
+**Why this matters:** Instead of pasting YouTube links or summarising videos manually, you build a persistent, searchable knowledge layer that your AI tools can tap into any time. The more channels you index, the richer the context becomes.
+
 ## Example Use Cases
 
 - **Idea mining:** "What business ideas have been mentioned that cost under $500 to start?"
