@@ -104,7 +104,25 @@ published: 2024-03-15
 
 This is where it gets powerful. Once you've ingested a few channels, the transcripts become local context that AI coding agents can reason over.
 
-**With Claude Code**, install the [QMD skill](https://github.com/tobilu/qmd) and Claude can search your knowledge base directly during conversations:
+### Install as a Claude Code Skill
+
+Copy the skill file into your Claude Code skills directory:
+
+```bash
+cp youtube-knowledge-base.md ~/.claude/skills/
+```
+
+Now Claude Code can ingest channels and search your knowledge base directly in conversation — just ask:
+
+```
+> "Ingest the Starter Story YouTube channel from 2024 onwards"
+> "Search my knowledge base for solo businesses that make $10K/month"
+> "What channels do I have indexed?"
+```
+
+### With QMD Skill
+
+Install the [QMD skill](https://github.com/tobilu/qmd) for even richer search capabilities. Claude can then search your knowledge base directly:
 
 ```
 > "Search my Starter Story knowledge base for businesses that started with under $500"
