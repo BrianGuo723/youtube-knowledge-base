@@ -35,7 +35,7 @@ cp .env.example .env
 ### Ingest a Channel
 
 ```bash
-python3 ingest.py "https://www.youtube.com/@StarterStoryHQ" --since 2024-01-01
+python3 ingest.py "https://www.youtube.com/@StarterStory" --since 2024-01-01
 ```
 
 This will:
@@ -54,7 +54,7 @@ Re-running is safe — it skips already-downloaded transcripts.
 qmd query "solo SaaS business ideas under $1000 to start"
 
 # Search a specific channel
-qmd query -c starterstoryhq "how to start a business with no money"
+qmd query -c starterstory "how to start a business with no money"
 ```
 
 QMD uses hybrid search: BM25 keyword matching + vector similarity + LLM re-ranking. Search by exact terms or by meaning.
@@ -79,7 +79,7 @@ QMD uses hybrid search: BM25 keyword matching + vector similarity + LLM re-ranki
 
 ```
 data/
-└── starterstoryhq/
+└── starterstory/
     ├── videos.csv              # Video metadata (title, URL, date)
     └── transcripts/
         ├── How_I_Built_a_1M_Business.md
