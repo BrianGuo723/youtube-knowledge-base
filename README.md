@@ -30,6 +30,8 @@ cp .env.example .env
 # Edit .env with your API keys
 ```
 
+> **Tip:** If you're using Claude Code, just paste this README into a conversation and ask it to set everything up for you — it'll walk through the API keys, install dependencies, and run your first ingestion.
+
 ### Ingest a Channel
 
 ```bash
